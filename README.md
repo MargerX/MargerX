@@ -72,6 +72,6 @@
 ---
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0B1F3A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/marcingierlak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:<spam filter> marcin at gierlak.com"><img src="https://img.shields.io/badge/Email-0B1F3A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
